@@ -15,3 +15,6 @@ The project is done when a site manager runs the dashboard locally and sees, for
 ## Pages
 
 <!-- One line per page, added by promote: [[Page name]]: what it holds. -->
+
+- [[open-meteo-and-streamlit]]: the weather request, how the working-hours low is computed, how the dashboard shows it, and the decisions behind them.
+- [[site-list]]: the format and current contents of `data/sites.csv`, and why the sites are what they are.
