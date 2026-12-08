@@ -6,6 +6,8 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "streamlit>=1.40",
     "requests>=2.32",
+    "pandas>=3.1.2",
+    "altair>=6.4.0",
 ]
 
 [dependency-groups]
