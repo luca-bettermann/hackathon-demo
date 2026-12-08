@@ -2,6 +2,16 @@
 
 A starting point for a team hackathon project with people and coding agents, with the [agent-harness](https://github.com/luca-bettermann/agent-harness) skills installed and set up.
 
+## Run the dashboard
+
+The dashboard shows, for every site in `data/sites.csv`, the lowest temperature between 08:00 and 19:00 local time for today and the next 2 days, from Open-Meteo. With [uv](https://docs.astral.sh/uv/) installed, run from the repository root:
+
+```bash
+uv run streamlit run src/app.py
+```
+
+Run the tests with `uv run pytest`.
+
 ## How it works
 
 <picture>
