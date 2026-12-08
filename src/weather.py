@@ -1,6 +1,8 @@
 """Open-Meteo forecast and the daily working-hours lows derived from it."""
 from datetime import date, datetime
 
+import requests
+
 WORK_START_HOUR = 8
 WORK_END_HOUR = 19  # inclusive
 
@@ -48,8 +50,6 @@ def fetch_forecast(sites) -> list[dict]:
 
     Returns one response per site, in the same order as `sites`.
     """
-    import requests
-
     params = {
         "latitude": ",".join(str(s.latitude) for s in sites),
         "longitude": ",".join(str(s.longitude) for s in sites),
