@@ -1,0 +1,8 @@
+city,latitude,longitude
+Munich,48.1374,11.5755
+Nowhere,,11.0
+Typo,abc,5.0
+NaNville,nan,4.0
+Mars,95.0,10.0
+Farwest,40.0,-190.0
+Eindhoven,51.4416,5.4697
