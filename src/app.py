@@ -3,6 +3,7 @@ from pathlib import Path
 
 import streamlit as st
 
+from plot import temperature_chart
 from sites import read_sites
 from weather import expander_title, fetch_forecast, working_hours_lows
 
@@ -18,3 +19,4 @@ forecasts = fetch_forecast(sites)
 for site, forecast in zip(sites, forecasts):
     with st.expander(expander_title(site.city, working_hours_lows(forecast))):
         st.write(site.city)
+        st.altair_chart(temperature_chart(forecast), width="stretch")
